@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/43LinkedListImplementation` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppLinkedListImplementation`](https://github.com/YuZhangWang/CppLinkedListImplementation) |
-| 配套博客 | [Linked List Implementation](https://yuzhang.wang/project-cpp-linked-list-implementation/) |
+| 配套博客 | [Linked List Implementation](https://yuzhang.wang/213-cpp-linked-list-implementation/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[Linked List Implementation](https://yuzhang.wang/project-cpp-linked-list-implementation/)
+- 博客文章：[Linked List Implementation](https://yuzhang.wang/213-cpp-linked-list-implementation/)
 - GitHub 仓库：[CppLinkedListImplementation](https://github.com/YuZhangWang/CppLinkedListImplementation)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
